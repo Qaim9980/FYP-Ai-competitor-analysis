@@ -1,0 +1,545 @@
+INFO:     Will watch for changes in these directories: ['D:\\Final FYP v2\\competitive_intelligence_production']
+INFO:     Uvicorn running on http://0.0.0.0:8000 (Press CTRL+C to quit)
+INFO:     Started reloader process [18032] using WatchFiles
+2026-05-12 03:41:02,898 - Chat_and_Decision - INFO - Ollama executor loaded successfully
+2026-05-12 03:41:02,902 - Onboarding - INFO - Ollama executor loaded successfully
+2026-05-12 03:41:02,924 - ProjectManager - INFO - Project database initialized: projects.db
+2026-05-12 03:41:02,926 - AnalysisManager - INFO - Analysis database initialized: analysis_history.db
+2026-05-12 03:41:02,929 - Chat_and_Decision - INFO - Database initialized: strategy_history.db
+INFO:     Started server process [11780]
+INFO:     Waiting for application startup.
+INFO:     Application startup complete.
+2026-05-12 03:42:25,624 - Onboarding - INFO - Profile loaded: xx4Yv4_b2s-3gua_06Q97A
+2026-05-12 03:42:39,631 - discover_competitor_runtime - INFO - Starting competitor discovery
+2026-05-12 03:42:39,632 - discover_competitor_runtime - INFO - Competitor discovery mode selected: seed-url
+2026-05-12 03:42:39,632 - discover_competitor_runtime - INFO - Scraping URL: https://Daraz.pk
+2026-05-12 03:42:42,705 - discover_competitor_runtime - INFO - Successfully scraped 9727 characters from https://Daraz.pk
+2026-05-12 03:43:03,860 - discover_competitor_runtime - WARNING - duckduckgo search request failed for query 'daraz.pk competitors': HTTPSConnectionPool(host='duckduckgo.com', port=443): Max retries exceeded with url: /html/?q=daraz.pk+competitors (Caused by ConnectTimeoutError(<HTTPSConnection(host='duckduckgo.com', port=443) at 0x2240d77b9d0>, 'Connection to duckduckgo.com timed out. (connect timeout=30)'))
+2026-05-12 03:43:24,956 - discover_competitor_runtime - INFO - Starting competitor discovery
+2026-05-12 03:43:25,019 - discover_competitor_runtime - INFO - Competitor discovery mode selected: seed-url
+2026-05-12 03:43:25,020 - discover_competitor_runtime - INFO - Scraping URL: https://Daraz.pk
+2026-05-12 03:43:27,983 - discover_competitor_runtime - INFO - Successfully scraped 9717 characters from https://Daraz.pk
+2026-05-12 03:43:33,017 - discover_competitor_runtime - WARNING - duckduckgo search request failed for query 'daraz.pk alternatives': HTTPSConnectionPool(host='duckduckgo.com', port=443): Max retries exceeded with url: /html/?q=daraz.pk+alternatives (Caused by ConnectTimeoutError(<HTTPSConnection(host='duckduckgo.com', port=443) at 0x2240d918b90>, 'Connection to duckduckgo.com timed out. (connect timeout=30)'))
+2026-05-12 03:43:49,047 - discover_competitor_runtime - WARNING - duckduckgo search request failed for query 'daraz.pk competitors': HTTPSConnectionPool(host='duckduckgo.com', port=443): Max retries exceeded with url: /html/?q=daraz.pk+competitors (Caused by ConnectTimeoutError(<HTTPSConnection(host='duckduckgo.com', port=443) at 0x2240d919f90>, 'Connection to duckduckgo.com timed out. (connect timeout=30)'))
+2026-05-12 03:44:04,892 - discover_competitor_runtime - WARNING - duckduckgo search request failed for query 'daraz competitors': HTTPSConnectionPool(host='duckduckgo.com', port=443): Max retries exceeded with url: /html/?q=daraz+competitors (Caused by ConnectTimeoutError(<HTTPSConnection(host='duckduckgo.com', port=443) at 0x2240d918910>, 'Connection to duckduckgo.com timed out. (connect timeout=30)'))
+2026-05-12 03:44:12,280 - discover_competitor_runtime - INFO - Starting competitor discovery
+2026-05-12 03:44:12,343 - discover_competitor_runtime - INFO - Competitor discovery mode selected: seed-url
+2026-05-12 03:44:12,344 - discover_competitor_runtime - INFO - Scraping URL: https://Daraz.pk
+2026-05-12 03:44:13,471 - discover_competitor_runtime - WARNING - duckduckgo search request failed for query 'daraz.pk alternatives': HTTPSConnectionPool(host='duckduckgo.com', port=443): Max retries exceeded with url: /html/?q=daraz.pk+alternatives (Caused by ConnectTimeoutError(<HTTPSConnection(host='duckduckgo.com', port=443) at 0x2240d91ae90>, 'Connection to duckduckgo.com timed out. (connect timeout=30)'))
+2026-05-12 03:44:15,695 - discover_competitor_runtime - INFO - Successfully scraped 9531 characters from https://Daraz.pk
+2026-05-12 03:44:34,923 - discover_competitor_runtime - WARNING - duckduckgo search request failed for query 'daraz alternatives': HTTPSConnectionPool(host='duckduckgo.com', port=443): Max retries exceeded with url: /html/?q=daraz+alternatives (Caused by ConnectTimeoutError(<HTTPSConnection(host='duckduckgo.com', port=443) at 0x2240d9182d0>, 'Connection to duckduckgo.com timed out. (connect timeout=30)'))
+2026-05-12 03:44:36,829 - discover_competitor_runtime - WARNING - duckduckgo search request failed for query 'daraz.pk competitors': HTTPSConnectionPool(host='duckduckgo.com', port=443): Max retries exceeded with url: /html/?q=daraz.pk+competitors (Caused by ConnectTimeoutError(<HTTPSConnection(host='duckduckgo.com', port=443) at 0x2240e154a50>, 'Connection to duckduckgo.com timed out. (connect timeout=30)'))
+2026-05-12 03:44:39,769 - discover_competitor_runtime - WARNING - duckduckgo search request failed for query 'daraz competitors': HTTPSConnectionPool(host='duckduckgo.com', port=443): Max retries exceeded with url: /html/?q=daraz+competitors (Caused by ConnectTimeoutError(<HTTPSConnection(host='duckduckgo.com', port=443) at 0x2240d91ac10>, 'Connection to duckduckgo.com timed out. (connect timeout=30)'))
+2026-05-12 03:45:03,011 - discover_competitor_runtime - WARNING - duckduckgo search request failed for query 'daraz.pk alternatives': HTTPSConnectionPool(host='duckduckgo.com', port=443): Max retries exceeded with url: /html/?q=daraz.pk+alternatives (Caused by ConnectTimeoutError(<HTTPSConnection(host='duckduckgo.com', port=443) at 0x2240e156fd0>, 'Connection to duckduckgo.com timed out. (connect timeout=30)'))
+2026-05-12 03:45:03,846 - discover_competitor_runtime - WARNING - duckduckgo search request failed for query 'Online Shopping Pakistan Fashion Electronics competitors': HTTPSConnectionPool(host='duckduckgo.com', port=443): Max retries exceeded with url: /html/?q=Online+Shopping+Pakistan+Fashion+Electronics+competitors (Caused by ConnectTimeoutError(<HTTPSConnection(host='duckduckgo.com', port=443) at 0x2240d918690>, 'Connection to duckduckgo.com timed out. (connect timeout=30)'))
+2026-05-12 03:45:05,802 - discover_competitor_runtime - WARNING - duckduckgo search request failed for query 'daraz alternatives': HTTPSConnectionPool(host='duckduckgo.com', port=443): Max retries exceeded with url: /html/?q=daraz+alternatives (Caused by ConnectTimeoutError(<HTTPSConnection(host='duckduckgo.com', port=443) at 0x2240d91ad50>, 'Connection to duckduckgo.com timed out. (connect timeout=30)'))
+2026-05-12 03:45:29,245 - discover_competitor_runtime - WARNING - duckduckgo search request failed for query 'daraz competitors': HTTPSConnectionPool(host='duckduckgo.com', port=443): Max retries exceeded with url: /html/?q=daraz+competitors (Caused by ConnectTimeoutError(<HTTPSConnection(host='duckduckgo.com', port=443) at 0x2240e156990>, 'Connection to duckduckgo.com timed out. (connect timeout=30)'))
+2026-05-12 03:45:32,109 - discover_competitor_runtime - WARNING - duckduckgo search request failed for query 'Online Shopping Pakistan Fashion Electronics competitors': HTTPSConnectionPool(host='duckduckgo.com', port=443): Max retries exceeded with url: /html/?q=Online+Shopping+Pakistan+Fashion+Electronics+competitors (Caused by ConnectTimeoutError(<HTTPSConnection(host='duckduckgo.com', port=443) at 0x2240e155310>, 'Connection to duckduckgo.com timed out. (connect timeout=30)'))
+2026-05-12 03:45:40,333 - discover_competitor_runtime - WARNING - duckduckgo search request failed for query 'Online Shopping Pakistan Fashion Electronics alternatives': HTTPSConnectionPool(host='duckduckgo.com', port=443): Max retries exceeded with url: /html/?q=Online+Shopping+Pakistan+Fashion+Electronics+alternatives (Caused by ConnectTimeoutError(<HTTPSConnection(host='duckduckgo.com', port=443) at 0x2240f618e10>, 'Connection to duckduckgo.com timed out. (connect timeout=30)'))
+2026-05-12 03:45:55,356 - discover_competitor_runtime - WARNING - duckduckgo search request failed for query 'daraz alternatives': HTTPSConnectionPool(host='duckduckgo.com', port=443): Max retries exceeded with url: /html/?q=daraz+alternatives (Caused by ConnectTimeoutError(<HTTPSConnection(host='duckduckgo.com', port=443) at 0x2240e1565d0>, 'Connection to duckduckgo.com timed out. (connect timeout=30)'))
+2026-05-12 03:45:58,229 - discover_competitor_runtime - WARNING - duckduckgo search request failed for query 'Online Shopping Pakistan Fashion Electronics alternatives': HTTPSConnectionPool(host='duckduckgo.com', port=443): Max retries exceeded with url: /html/?q=Online+Shopping+Pakistan+Fashion+Electronics+alternatives (Caused by ConnectTimeoutError(<HTTPSConnection(host='duckduckgo.com', port=443) at 0x2240f61a210>, 'Connection to duckduckgo.com timed out. (connect timeout=30)'))
+2026-05-12 03:46:08,069 - discover_competitor_runtime - WARNING - duckduckgo search request failed for query 'daraz pakistan app hair competitors': HTTPSConnectionPool(host='duckduckgo.com', port=443): Max retries exceeded with url: /html/?q=daraz+pakistan+app+hair+competitors (Caused by ConnectTimeoutError(<HTTPSConnection(host='duckduckgo.com', port=443) at 0x2240e156850>, 'Connection to duckduckgo.com timed out. (connect timeout=30)'))
+2026-05-12 03:46:21,248 - discover_competitor_runtime - WARNING - duckduckgo search request failed for query 'Online Shopping Pakistan Fashion Electronics competitors': HTTPSConnectionPool(host='duckduckgo.com', port=443): Max retries exceeded with url: /html/?q=Online+Shopping+Pakistan+Fashion+Electronics+competitors (Caused by ConnectTimeoutError(<HTTPSConnection(host='duckduckgo.com', port=443) at 0x2240e157b10>, 'Connection to duckduckgo.com timed out. (connect timeout=30)'))
+2026-05-12 03:46:22,519 - discover_competitor_runtime - WARNING - duckduckgo search request failed for query 'daraz pakistan app hair competitors': HTTPSConnectionPool(host='duckduckgo.com', port=443): Max retries exceeded with url: /html/?q=daraz+pakistan+app+hair+competitors (Caused by ConnectTimeoutError(<HTTPSConnection(host='duckduckgo.com', port=443) at 0x2240e155a90>, 'Connection to duckduckgo.com timed out. (connect timeout=30)'))
+2026-05-12 03:46:39,176 - discover_competitor_runtime - WARNING - duckduckgo search request failed for query 'daraz pakistan app hair alternatives': HTTPSConnectionPool(host='duckduckgo.com', port=443): Max retries exceeded with url: /html/?q=daraz+pakistan+app+hair+alternatives (Caused by ConnectTimeoutError(<HTTPSConnection(host='duckduckgo.com', port=443) at 0x2240e156990>, 'Connection to duckduckgo.com timed out. (connect timeout=30)'))
+2026-05-12 03:46:45,166 - discover_competitor_runtime - INFO - Scraping URL: https://daraz.com/
+2026-05-12 03:46:46,706 - discover_competitor_runtime - INFO - Successfully scraped 12 characters from https://daraz.com/
+2026-05-12 03:46:46,771 - ollama_chat_model_runtime - INFO - Starting Ollama operation: competitor_candidate_validation
+2026-05-12 03:46:47,411 - discover_competitor_runtime - WARNING - duckduckgo search request failed for query 'daraz pakistan app hair alternatives': HTTPSConnectionPool(host='duckduckgo.com', port=443): Max retries exceeded with url: /html/?q=daraz+pakistan+app+hair+alternatives (Caused by ConnectTimeoutError(<HTTPSConnection(host='duckduckgo.com', port=443) at 0x2240e155d10>, 'Connection to duckduckgo.com timed out. (connect timeout=30)'))
+2026-05-12 03:46:49,097 - discover_competitor_runtime - WARNING - duckduckgo search request failed for query 'Online Shopping Pakistan Fashion Electronics alternatives': HTTPSConnectionPool(host='duckduckgo.com', port=443): Max retries exceeded with url: /html/?q=Online+Shopping+Pakistan+Fashion+Electronics+alternatives (Caused by ConnectTimeoutError(<HTTPSConnection(host='duckduckgo.com', port=443) at 0x2240d918910>, 'Connection to duckduckgo.com timed out. (connect timeout=30)'))
+2026-05-12 03:46:50,710 - discover_competitor_runtime - INFO - Scraping URL: https://daraz.com/
+2026-05-12 03:46:52,233 - discover_competitor_runtime - INFO - Successfully scraped 12 characters from https://daraz.com/
+2026-05-12 03:46:52,298 - ollama_chat_model_runtime - INFO - Starting Ollama operation: competitor_candidate_validation
+2026-05-12 03:47:01,957 - httpx - INFO - HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2026-05-12 03:47:01,959 - ollama_chat_model_runtime - INFO - Completed competitor_candidate_validation successfully
+2026-05-12 03:47:01,960 - discover_competitor_runtime - INFO - Scraping URL: https://daraz.com/markets/pakistan/
+2026-05-12 03:47:03,292 - discover_competitor_runtime - INFO - Successfully scraped 16 characters from https://daraz.com/markets/pakistan/
+2026-05-12 03:47:03,356 - ollama_chat_model_runtime - INFO - Starting Ollama operation: competitor_candidate_validation
+2026-05-12 03:47:07,595 - httpx - INFO - HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2026-05-12 03:47:07,657 - ollama_chat_model_runtime - INFO - Completed competitor_candidate_validation successfully
+2026-05-12 03:47:07,657 - discover_competitor_runtime - INFO - Scraping URL: https://daraz.com/markets/pakistan/
+2026-05-12 03:47:09,026 - discover_competitor_runtime - INFO - Successfully scraped 16 characters from https://daraz.com/markets/pakistan/
+2026-05-12 03:47:09,090 - ollama_chat_model_runtime - INFO - Starting Ollama operation: competitor_candidate_validation
+2026-05-12 03:47:13,505 - discover_competitor_runtime - WARNING - duckduckgo search request failed for query 'daraz pakistan app hair competitors': HTTPSConnectionPool(host='duckduckgo.com', port=443): Max retries exceeded with url: /html/?q=daraz+pakistan+app+hair+competitors (Caused by ConnectTimeoutError(<HTTPSConnection(host='duckduckgo.com', port=443) at 0x2240d91b250>, 'Connection to duckduckgo.com timed out. (connect timeout=30)'))
+2026-05-12 03:47:14,367 - httpx - INFO - HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2026-05-12 03:47:14,369 - ollama_chat_model_runtime - INFO - Completed competitor_candidate_validation successfully
+2026-05-12 03:47:14,369 - discover_competitor_runtime - INFO - Scraping URL: https://codes.pk/daraz-vouchers
+2026-05-12 03:47:16,430 - discover_competitor_runtime - INFO - Successfully scraped 7674 characters from https://codes.pk/daraz-vouchers
+2026-05-12 03:47:16,434 - ollama_chat_model_runtime - INFO - Starting Ollama operation: competitor_candidate_validation
+2026-05-12 03:47:19,781 - httpx - INFO - HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2026-05-12 03:47:19,843 - ollama_chat_model_runtime - INFO - Completed competitor_candidate_validation successfully
+2026-05-12 03:47:19,845 - discover_competitor_runtime - INFO - Scraping URL: https://codes.pk/daraz-vouchers
+2026-05-12 03:47:21,617 - discover_competitor_runtime - INFO - Successfully scraped 7674 characters from https://codes.pk/daraz-vouchers
+2026-05-12 03:47:21,620 - ollama_chat_model_runtime - INFO - Starting Ollama operation: competitor_candidate_validation
+2026-05-12 03:47:38,278 - discover_competitor_runtime - WARNING - duckduckgo search request failed for query 'daraz pakistan app hair alternatives': HTTPSConnectionPool(host='duckduckgo.com', port=443): Max retries exceeded with url: /html/?q=daraz+pakistan+app+hair+alternatives (Caused by ConnectTimeoutError(<HTTPSConnection(host='duckduckgo.com', port=443) at 0x2240d77ac10>, 'Connection to duckduckgo.com timed out. (connect timeout=30)'))
+2026-05-12 03:47:41,484 - discover_competitor_runtime - INFO - Scraping URL: https://daraz.com/
+2026-05-12 03:47:42,821 - discover_competitor_runtime - INFO - Successfully scraped 12 characters from https://daraz.com/
+2026-05-12 03:47:42,884 - ollama_chat_model_runtime - INFO - Starting Ollama operation: competitor_candidate_validation
+2026-05-12 03:47:51,961 - httpx - INFO - HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2026-05-12 03:47:52,023 - ollama_chat_model_runtime - INFO - Completed competitor_candidate_validation successfully
+2026-05-12 03:47:52,025 - discover_competitor_runtime - INFO - Scraping URL: https://poki.com/
+2026-05-12 03:47:53,507 - discover_competitor_runtime - INFO - Successfully scraped 6014 characters from https://poki.com/
+2026-05-12 03:47:53,511 - ollama_chat_model_runtime - INFO - Starting Ollama operation: competitor_candidate_validation
+2026-05-12 03:47:57,730 - httpx - INFO - HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2026-05-12 03:47:57,764 - ollama_chat_model_runtime - INFO - Completed competitor_candidate_validation successfully
+2026-05-12 03:47:57,764 - discover_competitor_runtime - INFO - Scraping URL: https://poki.com/
+2026-05-12 03:47:59,345 - discover_competitor_runtime - INFO - Successfully scraped 6014 characters from https://poki.com/
+2026-05-12 03:47:59,414 - ollama_chat_model_runtime - INFO - Starting Ollama operation: competitor_candidate_validation
+2026-05-12 03:48:04,648 - httpx - INFO - HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2026-05-12 03:48:04,649 - ollama_chat_model_runtime - INFO - Completed competitor_candidate_validation successfully
+2026-05-12 03:48:04,649 - discover_competitor_runtime - INFO - Scraping URL: https://daraz.com/markets/pakistan/
+2026-05-12 03:48:06,038 - discover_competitor_runtime - INFO - Successfully scraped 16 characters from https://daraz.com/markets/pakistan/
+2026-05-12 03:48:06,101 - ollama_chat_model_runtime - INFO - Starting Ollama operation: competitor_candidate_validation
+2026-05-12 03:48:32,124 - ollama_chat_model_runtime - ERROR - Ollama operation failed: competitor_candidate_validation
+2026-05-12 03:48:32,125 - discover_competitor_runtime - INFO - Scraping URL: https://www.crazygames.com/
+2026-05-12 03:48:32,124 - ollama_chat_model_runtime - ERROR - Ollama operation failed: competitor_candidate_validation
+2026-05-12 03:48:32,124 - ollama_chat_model_runtime - ERROR - Ollama operation failed: competitor_candidate_validation
+2026-05-12 03:48:32,128 - discover_competitor_runtime - INFO - Scraping URL: https://www.crazygames.com/
+2026-05-12 03:48:32,127 - discover_competitor_runtime - INFO - Scraping URL: https://codes.pk/daraz-vouchers
+2026-05-12 03:48:33,804 - discover_competitor_runtime - INFO - Successfully scraped 3696 characters from https://www.crazygames.com/
+2026-05-12 03:48:33,822 - ollama_chat_model_runtime - INFO - Starting Ollama operation: competitor_candidate_validation
+2026-05-12 03:48:33,892 - discover_competitor_runtime - INFO - Successfully scraped 7674 characters from https://codes.pk/daraz-vouchers
+2026-05-12 03:48:33,896 - ollama_chat_model_runtime - INFO - Starting Ollama operation: competitor_candidate_validation
+2026-05-12 03:48:34,006 - discover_competitor_runtime - INFO - Successfully scraped 3696 characters from https://www.crazygames.com/
+2026-05-12 03:48:34,012 - ollama_chat_model_runtime - INFO - Starting Ollama operation: competitor_candidate_validation
+2026-05-12 03:48:44,961 - ollama_chat_model_runtime - ERROR - Ollama operation failed: competitor_candidate_validation
+2026-05-12 03:48:44,964 - discover_competitor_runtime - INFO - Scraping URL: https://www.igrice123.rs/
+2026-05-12 03:48:44,962 - ollama_chat_model_runtime - ERROR - Ollama operation failed: competitor_candidate_validation
+2026-05-12 03:48:44,961 - ollama_chat_model_runtime - ERROR - Ollama operation failed: competitor_candidate_validation
+2026-05-12 03:48:44,968 - discover_competitor_runtime - INFO - Scraping URL: https://www.igrice123.rs/
+2026-05-12 03:48:44,967 - discover_competitor_runtime - INFO - Scraping URL: https://poki.com/
+2026-05-12 03:48:46,431 - discover_competitor_runtime - INFO - Successfully scraped 6014 characters from https://poki.com/
+2026-05-12 03:48:46,435 - ollama_chat_model_runtime - INFO - Starting Ollama operation: competitor_candidate_validation
+2026-05-12 03:48:46,904 - discover_competitor_runtime - INFO - Successfully scraped 4492 characters from https://www.igrice123.rs/
+2026-05-12 03:48:46,906 - ollama_chat_model_runtime - INFO - Starting Ollama operation: competitor_candidate_validation
+2026-05-12 03:48:47,830 - discover_competitor_runtime - INFO - Successfully scraped 4492 characters from https://www.igrice123.rs/
+2026-05-12 03:48:47,832 - ollama_chat_model_runtime - INFO - Starting Ollama operation: competitor_candidate_validation
+2026-05-12 03:48:50,938 - ollama_chat_model_runtime - ERROR - Ollama operation failed: competitor_candidate_validation
+2026-05-12 03:48:50,940 - discover_competitor_runtime - INFO - Scraping URL: https://www.crazygames.com/
+2026-05-12 03:48:50,939 - ollama_chat_model_runtime - ERROR - Ollama operation failed: competitor_candidate_validation
+2026-05-12 03:48:50,939 - ollama_chat_model_runtime - ERROR - Ollama operation failed: competitor_candidate_validation
+2026-05-12 03:48:50,944 - discover_competitor_runtime - INFO - Scraping URL: https://kizi.com/
+2026-05-12 03:48:50,942 - discover_competitor_runtime - INFO - Scraping URL: https://kizi.com/
+2026-05-12 03:48:52,572 - discover_competitor_runtime - INFO - Successfully scraped 3696 characters from https://www.crazygames.com/
+2026-05-12 03:48:52,578 - ollama_chat_model_runtime - INFO - Starting Ollama operation: competitor_candidate_validation
+2026-05-12 03:48:53,731 - discover_competitor_runtime - INFO - Successfully scraped 5911 characters from https://kizi.com/
+2026-05-12 03:48:53,734 - ollama_chat_model_runtime - INFO - Starting Ollama operation: competitor_candidate_validation
+2026-05-12 03:48:53,887 - discover_competitor_runtime - INFO - Successfully scraped 5911 characters from https://kizi.com/
+2026-05-12 03:48:53,891 - ollama_chat_model_runtime - INFO - Starting Ollama operation: competitor_candidate_validation
+2026-05-12 03:48:55,341 - ollama_chat_model_runtime - ERROR - Ollama operation failed: competitor_candidate_validation
+2026-05-12 03:48:55,342 - discover_competitor_runtime - INFO - Scraping URL: https://www.igrice123.rs/
+2026-05-12 03:48:55,341 - ollama_chat_model_runtime - ERROR - Ollama operation failed: competitor_candidate_validation
+2026-05-12 03:48:55,341 - ollama_chat_model_runtime - ERROR - Ollama operation failed: competitor_candidate_validation
+2026-05-12 03:48:55,345 - discover_competitor_runtime - INFO - Scraping URL: https://www.gamesgames.com/
+2026-05-12 03:48:55,347 - discover_competitor_runtime - INFO - Scraping URL: https://www.gamesgames.com/
+2026-05-12 03:48:57,011 - discover_competitor_runtime - INFO - Successfully scraped 4492 characters from https://www.igrice123.rs/
+2026-05-12 03:48:57,014 - ollama_chat_model_runtime - INFO - Starting Ollama operation: competitor_candidate_validation
+2026-05-12 03:48:58,265 - discover_competitor_runtime - INFO - Successfully scraped 8997 characters from https://www.gamesgames.com/
+2026-05-12 03:48:58,268 - ollama_chat_model_runtime - INFO - Starting Ollama operation: competitor_candidate_validation
+2026-05-12 03:49:27,311 - discover_competitor_runtime - ERROR - Request timeout for https://www.gamesgames.com/ (>30s)
+2026-05-12 03:49:27,373 - discover_competitor_runtime - INFO - Scraping URL: https://www.addictinggames.com/
+2026-05-12 03:49:30,316 - discover_competitor_runtime - INFO - Successfully scraped 5118 characters from https://www.addictinggames.com/
+2026-05-12 03:49:30,319 - ollama_chat_model_runtime - INFO - Starting Ollama operation: competitor_candidate_validation
+2026-05-12 03:49:31,171 - httpx - INFO - HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2026-05-12 03:49:31,172 - ollama_chat_model_runtime - INFO - Completed competitor_candidate_validation successfully
+2026-05-12 03:49:31,173 - discover_competitor_runtime - INFO - Scraping URL: https://www.addictinggames.com/
+2026-05-12 03:49:32,965 - discover_competitor_runtime - INFO - Successfully scraped 5118 characters from https://www.addictinggames.com/
+2026-05-12 03:49:32,969 - ollama_chat_model_runtime - INFO - Starting Ollama operation: competitor_candidate_validation
+2026-05-12 03:50:06,719 - httpx - INFO - HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2026-05-12 03:50:06,720 - ollama_chat_model_runtime - INFO - Completed competitor_candidate_validation successfully
+2026-05-12 03:50:06,721 - discover_competitor_runtime - INFO - Scraping URL: https://kizi.com/
+2026-05-12 03:50:08,873 - discover_competitor_runtime - INFO - Successfully scraped 5911 characters from https://kizi.com/
+2026-05-12 03:50:08,937 - ollama_chat_model_runtime - INFO - Starting Ollama operation: competitor_candidate_validation
+2026-05-12 03:50:34,959 - httpx - INFO - HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2026-05-12 03:50:34,960 - ollama_chat_model_runtime - INFO - Completed competitor_candidate_validation successfully
+2026-05-12 03:50:34,961 - discover_competitor_runtime - INFO - Scraping URL: https://poki.com/en/popular
+2026-05-12 03:50:36,425 - discover_competitor_runtime - INFO - Successfully scraped 2832 characters from https://poki.com/en/popular
+2026-05-12 03:50:36,492 - ollama_chat_model_runtime - INFO - Starting Ollama operation: competitor_candidate_validation
+2026-05-12 03:50:43,885 - httpx - INFO - HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2026-05-12 03:50:43,947 - ollama_chat_model_runtime - INFO - Completed competitor_candidate_validation successfully
+2026-05-12 03:50:43,949 - discover_competitor_runtime - INFO - Scraping URL: https://poki.com/en/popular
+2026-05-12 03:50:45,510 - discover_competitor_runtime - INFO - Successfully scraped 2808 characters from https://poki.com/en/popular
+2026-05-12 03:50:45,575 - ollama_chat_model_runtime - INFO - Starting Ollama operation: competitor_candidate_validation
+2026-05-12 03:51:11,538 - httpx - INFO - HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2026-05-12 03:51:11,539 - ollama_chat_model_runtime - INFO - Completed competitor_candidate_validation successfully
+2026-05-12 03:51:11,540 - discover_competitor_runtime - INFO - Scraping URL: https://www.gamesgames.com/
+2026-05-12 03:51:14,133 - discover_competitor_runtime - INFO - Successfully scraped 8997 characters from https://www.gamesgames.com/
+2026-05-12 03:51:14,174 - ollama_chat_model_runtime - INFO - Starting Ollama operation: competitor_candidate_validation
+2026-05-12 03:51:42,028 - httpx - INFO - HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2026-05-12 03:51:42,036 - ollama_chat_model_runtime - INFO - Completed competitor_candidate_validation successfully
+2026-05-12 03:51:42,038 - discover_competitor_runtime - INFO - Scraping URL: https://www.crazygames.com/new
+2026-05-12 03:51:43,454 - discover_competitor_runtime - INFO - Successfully scraped 1989 characters from https://www.crazygames.com/new
+2026-05-12 03:51:43,459 - ollama_chat_model_runtime - INFO - Starting Ollama operation: competitor_candidate_validation
+2026-05-12 03:52:05,782 - httpx - INFO - HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2026-05-12 03:52:05,835 - ollama_chat_model_runtime - INFO - Completed competitor_candidate_validation successfully
+2026-05-12 03:52:05,837 - discover_competitor_runtime - INFO - Scraping URL: https://www.crazygames.com/new
+2026-05-12 03:52:07,301 - discover_competitor_runtime - INFO - Successfully scraped 1989 characters from https://www.crazygames.com/new
+2026-05-12 03:52:07,306 - ollama_chat_model_runtime - INFO - Starting Ollama operation: competitor_candidate_validation
+2026-05-12 03:52:34,800 - httpx - INFO - HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2026-05-12 03:52:34,801 - ollama_chat_model_runtime - INFO - Completed competitor_candidate_validation successfully
+2026-05-12 03:52:34,803 - discover_competitor_runtime - INFO - Scraping URL: https://www.addictinggames.com/
+2026-05-12 03:52:37,217 - discover_competitor_runtime - INFO - Successfully scraped 5118 characters from https://www.addictinggames.com/
+2026-05-12 03:52:37,220 - ollama_chat_model_runtime - INFO - Starting Ollama operation: competitor_candidate_validation
+2026-05-12 03:53:06,339 - httpx - INFO - HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2026-05-12 03:53:06,390 - ollama_chat_model_runtime - INFO - Completed competitor_candidate_validation successfully
+2026-05-12 03:53:06,392 - discover_competitor_runtime - INFO - Scraping URL: https://shoponlina.com/en/best-online-shopping-website-in-pakistan/
+2026-05-12 03:53:08,360 - discover_competitor_runtime - INFO - Successfully scraped 10000 characters from https://shoponlina.com/en/best-online-shopping-website-in-pakistan/
+2026-05-12 03:53:08,365 - ollama_chat_model_runtime - INFO - Starting Ollama operation: competitor_candidate_validation
+2026-05-12 03:53:14,660 - httpx - INFO - HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2026-05-12 03:53:14,689 - ollama_chat_model_runtime - INFO - Completed competitor_candidate_validation successfully
+2026-05-12 03:53:14,692 - discover_competitor_runtime - INFO - Scraping URL: https://shoponlina.com/en/best-online-shopping-website-in-pakistan/
+2026-05-12 03:53:15,871 - discover_competitor_runtime - INFO - Successfully scraped 10000 characters from https://shoponlina.com/en/best-online-shopping-website-in-pakistan/
+2026-05-12 03:53:15,874 - ollama_chat_model_runtime - INFO - Starting Ollama operation: competitor_candidate_validation
+WARNING:  WatchFiles detected changes in 'Discover competetor.py'. Reloading...
+2026-05-12 03:53:42,666 - httpx - INFO - HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2026-05-12 03:53:42,667 - ollama_chat_model_runtime - INFO - Completed competitor_candidate_validation successfully
+2026-05-12 03:53:42,668 - discover_competitor_runtime - INFO - Scraping URL: https://poki.com/en/popular
+2026-05-12 03:53:44,125 - discover_competitor_runtime - INFO - Successfully scraped 2808 characters from https://poki.com/en/popular
+2026-05-12 03:53:44,129 - ollama_chat_model_runtime - INFO - Starting Ollama operation: competitor_candidate_validation
+INFO:     Shutting down
+INFO:     Waiting for background tasks to complete. (CTRL+C to force quit)
+2026-05-12 03:54:10,241 - httpx - INFO - HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2026-05-12 03:54:10,292 - ollama_chat_model_runtime - INFO - Completed competitor_candidate_validation successfully
+2026-05-12 03:54:10,295 - discover_competitor_runtime - INFO - Scraping URL: https://markaz.app
+2026-05-12 03:54:13,002 - discover_competitor_runtime - INFO - Successfully scraped 4277 characters from https://markaz.app
+2026-05-12 03:54:13,007 - ollama_chat_model_runtime - INFO - Starting Ollama operation: competitor_candidate_validation
+2026-05-12 03:54:18,761 - httpx - INFO - HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2026-05-12 03:54:18,762 - ollama_chat_model_runtime - INFO - Completed competitor_candidate_validation successfully
+2026-05-12 03:54:18,763 - discover_competitor_runtime - INFO - Scraping URL: https://markaz.app
+2026-05-12 03:54:21,091 - discover_competitor_runtime - INFO - Successfully scraped 4277 characters from https://markaz.app
+2026-05-12 03:54:21,096 - ollama_chat_model_runtime - INFO - Starting Ollama operation: competitor_candidate_validation
+2026-05-12 03:54:46,948 - httpx - INFO - HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2026-05-12 03:54:46,949 - ollama_chat_model_runtime - INFO - Completed competitor_candidate_validation successfully
+2026-05-12 03:54:46,950 - discover_competitor_runtime - INFO - Scraping URL: https://www.crazygames.com/new
+2026-05-12 03:54:48,720 - discover_competitor_runtime - INFO - Successfully scraped 1989 characters from https://www.crazygames.com/new
+2026-05-12 03:54:48,724 - ollama_chat_model_runtime - INFO - Starting Ollama operation: competitor_candidate_validation
+2026-05-12 03:55:09,046 - httpx - INFO - HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2026-05-12 03:55:09,098 - ollama_chat_model_runtime - INFO - Completed competitor_candidate_validation successfully
+2026-05-12 03:55:09,108 - discover_competitor_runtime - INFO - Competitor discovery completed
+2026-05-12 03:55:16,841 - httpx - INFO - HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2026-05-12 03:55:16,843 - ollama_chat_model_runtime - INFO - Completed competitor_candidate_validation successfully
+2026-05-12 03:55:16,848 - discover_competitor_runtime - INFO - Competitor discovery completed
+2026-05-12 03:55:46,317 - httpx - INFO - HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2026-05-12 03:55:46,319 - ollama_chat_model_runtime - INFO - Completed competitor_candidate_validation successfully
+2026-05-12 03:55:46,321 - discover_competitor_runtime - INFO - Scraping URL: https://shoponlina.com/en/best-online-shopping-website-in-pakistan/
+2026-05-12 03:55:47,354 - discover_competitor_runtime - INFO - Successfully scraped 10000 characters from https://shoponlina.com/en/best-online-shopping-website-in-pakistan/
+2026-05-12 03:55:47,357 - ollama_chat_model_runtime - INFO - Starting Ollama operation: competitor_candidate_validation
+2026-05-12 03:56:16,516 - httpx - INFO - HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2026-05-12 03:56:16,518 - ollama_chat_model_runtime - INFO - Completed competitor_candidate_validation successfully
+2026-05-12 03:56:16,519 - discover_competitor_runtime - INFO - Scraping URL: https://markaz.app
+2026-05-12 03:56:18,847 - discover_competitor_runtime - INFO - Successfully scraped 4277 characters from https://markaz.app
+2026-05-12 03:56:18,852 - ollama_chat_model_runtime - INFO - Starting Ollama operation: competitor_candidate_validation
+2026-05-12 03:56:41,023 - httpx - INFO - HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2026-05-12 03:56:41,087 - ollama_chat_model_runtime - INFO - Completed competitor_candidate_validation successfully
+2026-05-12 03:56:41,092 - discover_competitor_runtime - INFO - Competitor discovery completed
+INFO:     Waiting for application shutdown.
+INFO:     Application shutdown complete.
+INFO:     Finished server process [11780]
+WARNING:  WatchFiles detected changes in 'Discover competetor.py'. Reloading...
+Process SpawnProcess-2:
+Traceback (most recent call last):
+  File "C:\Python314\Lib\multiprocessing\process.py", line 320, in _bootstrap
+    self.run()
+    ~~~~~~~~^^
+  File "C:\Python314\Lib\multiprocessing\process.py", line 108, in run
+    self._target(*self._args, **self._kwargs)
+    ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Malik\AppData\Roaming\Python\Python314\site-packages\uvicorn\_subprocess.py", line 76, in subprocess_started
+    config.configure_logging()
+    ~~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "C:\Users\Malik\AppData\Roaming\Python\Python314\site-packages\uvicorn\config.py", line 377, in configure_logging
+    logging.config.dictConfig(self.log_config)
+    ~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^
+  File "C:\Python314\Lib\logging\config.py", line 946, in dictConfig
+    dictConfigClass(config).configure()
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "C:\Python314\Lib\logging\config.py", line 583, in configure
+    formatters[name] = self.configure_formatter(
+                       ~~~~~~~~~~~~~~~~~~~~~~~~^
+                                        formatters[name])
+                                        ^^^^^^^^^^^^^^^^^
+  File "C:\Python314\Lib\logging\config.py", line 693, in configure_formatter
+    result = self.configure_custom(config)
+  File "C:\Python314\Lib\logging\config.py", line 486, in configure_custom
+    kwargs = {k: config[k] for k in config if (k != '.' and valid_ident(k))}
+                                                            ~~~~~~~~~~~^^^
+  File "C:\Python314\Lib\logging\config.py", line 298, in valid_ident
+    m = IDENTIFIER.match(s)
+KeyboardInterrupt
+2026-05-12 03:56:44,210 - Chat_and_Decision - INFO - Ollama executor loaded successfully
+2026-05-12 03:56:44,278 - Onboarding - INFO - Ollama executor loaded successfully
+2026-05-12 03:56:44,293 - ProjectManager - INFO - Project database initialized: projects.db
+2026-05-12 03:56:44,294 - AnalysisManager - INFO - Analysis database initialized: analysis_history.db
+2026-05-12 03:56:44,295 - Chat_and_Decision - INFO - Database initialized: strategy_history.db
+INFO:     Started server process [1960]
+INFO:     Waiting for application startup.
+INFO:     Application startup complete.
+2026-05-12 03:57:33,565 - Onboarding - INFO - Profile loaded: xx4Yv4_b2s-3gua_06Q97A
+2026-05-12 03:57:51,772 - discover_competitor_runtime - INFO - \U0001f680 Starting competitor discovery...
+2026-05-12 03:57:51,773 - discover_competitor_runtime - INFO - \U0001f4dd Input: Daraz.pk
+2026-05-12 03:57:51,774 - discover_competitor_runtime - INFO - \U0001f3af Target: 10 competitors
+2026-05-12 03:57:51,774 - discover_competitor_runtime - INFO - \U0001f50d Detection mode: seed-url
+2026-05-12 03:57:51,774 - discover_competitor_runtime - INFO - \U0001f310 Normalizing seed URL...
+2026-05-12 03:57:51,775 - discover_competitor_runtime - INFO - \U0001f4e5 Scraping seed website...
+2026-05-12 03:57:51,775 - discover_competitor_runtime - INFO - Scraping URL: https://Daraz.pk
+2026-05-12 03:57:54,845 - discover_competitor_runtime - INFO - Successfully scraped 9372 characters from https://Daraz.pk
+2026-05-12 03:57:54,913 - discover_competitor_runtime - INFO - \U0001f511 Extracting keywords from content...
+2026-05-12 03:57:54,916 - discover_competitor_runtime - INFO - \U0001f4ca Found 10 keywords: daraz, pakistan, app, camera, download
+2026-05-12 03:57:54,918 - discover_competitor_runtime - INFO - \U0001f50e Building search queries...
+2026-05-12 03:57:54,919 - discover_competitor_runtime - INFO - \U0001f4dd Generated 8 search queries
+2026-05-12 03:57:54,920 - discover_competitor_runtime - INFO - \U0001f30d Searching for competitor candidates...
+WARNING:  WatchFiles detected changes in 'test_discovery_logging.py'. Reloading...
+2026-05-12 03:58:15,978 - discover_competitor_runtime - WARNING - duckduckgo search request failed for query 'daraz.pk competitors': HTTPSConnectionPool(host='duckduckgo.com', port=443): Max retries exceeded with url: /html/?q=daraz.pk+competitors (Caused by ConnectTimeoutError(<HTTPSConnection(host='duckduckgo.com', port=443) at 0x171b1828a50>, 'Connection to duckduckgo.com timed out. (connect timeout=30)'))
+2026-05-12 03:58:37,066 - discover_competitor_runtime - INFO - \U0001f680 Starting competitor discovery...
+INFO:     Shutting down
+2026-05-12 03:58:37,069 - discover_competitor_runtime - INFO - \U0001f4dd Input: Daraz.pk
+2026-05-12 03:58:37,069 - discover_competitor_runtime - INFO - \U0001f3af Target: 10 competitors
+2026-05-12 03:58:37,070 - discover_competitor_runtime - INFO - \U0001f50d Detection mode: seed-url
+2026-05-12 03:58:37,071 - discover_competitor_runtime - INFO - \U0001f310 Normalizing seed URL...
+2026-05-12 03:58:37,071 - discover_competitor_runtime - INFO - \U0001f4e5 Scraping seed website...
+2026-05-12 03:58:37,072 - discover_competitor_runtime - INFO - Scraping URL: https://Daraz.pk
+INFO:     Waiting for connections to close. (CTRL+C to force quit)
+2026-05-12 03:58:39,024 - discover_competitor_runtime - WARNING - duckduckgo search request failed for query 'daraz.pk alternatives': HTTPSConnectionPool(host='duckduckgo.com', port=443): Max retries exceeded with url: /html/?q=daraz.pk+alternatives (Caused by ConnectTimeoutError(<HTTPSConnection(host='duckduckgo.com', port=443) at 0x171b1829590>, 'Connection to duckduckgo.com timed out. (connect timeout=30)'))
+2026-05-12 03:58:40,015 - discover_competitor_runtime - INFO - Successfully scraped 9884 characters from https://Daraz.pk
+2026-05-12 03:58:40,020 - discover_competitor_runtime - INFO - \U0001f511 Extracting keywords from content...
+2026-05-12 03:58:40,022 - discover_competitor_runtime - INFO - \U0001f4ca Found 10 keywords: daraz, pakistan, app, camera, hair
+2026-05-12 03:58:40,023 - discover_competitor_runtime - INFO - \U0001f50e Building search queries...
+2026-05-12 03:58:40,024 - discover_competitor_runtime - INFO - \U0001f4dd Generated 8 search queries
+2026-05-12 03:58:40,024 - discover_competitor_runtime - INFO - \U0001f30d Searching for competitor candidates...
+2026-05-12 03:59:01,042 - discover_competitor_runtime - WARNING - duckduckgo search request failed for query 'daraz.pk competitors': HTTPSConnectionPool(host='duckduckgo.com', port=443): Max retries exceeded with url: /html/?q=daraz.pk+competitors (Caused by ConnectTimeoutError(<HTTPSConnection(host='duckduckgo.com', port=443) at 0x171b182a210>, 'Connection to duckduckgo.com timed out. (connect timeout=30)'))
+2026-05-12 03:59:05,351 - discover_competitor_runtime - WARNING - duckduckgo search request failed for query 'daraz competitors': HTTPSConnectionPool(host='duckduckgo.com', port=443): Max retries exceeded with url: /html/?q=daraz+competitors (Caused by ConnectTimeoutError(<HTTPSConnection(host='duckduckgo.com', port=443) at 0x171b1829310>, 'Connection to duckduckgo.com timed out. (connect timeout=30)'))
+INFO:     Waiting for background tasks to complete. (CTRL+C to force quit)
+2026-05-12 03:59:24,394 - discover_competitor_runtime - WARNING - duckduckgo search request failed for query 'daraz.pk alternatives': HTTPSConnectionPool(host='duckduckgo.com', port=443): Max retries exceeded with url: /html/?q=daraz.pk+alternatives (Caused by ConnectTimeoutError(<HTTPSConnection(host='duckduckgo.com', port=443) at 0x171b182a990>, 'Connection to duckduckgo.com timed out. (connect timeout=30)'))
+2026-05-12 03:59:31,437 - discover_competitor_runtime - WARNING - duckduckgo search request failed for query 'daraz alternatives': HTTPSConnectionPool(host='duckduckgo.com', port=443): Max retries exceeded with url: /html/?q=daraz+alternatives (Caused by ConnectTimeoutError(<HTTPSConnection(host='duckduckgo.com', port=443) at 0x171b1828690>, 'Connection to duckduckgo.com timed out. (connect timeout=30)'))
+2026-05-12 03:59:50,862 - discover_competitor_runtime - WARNING - duckduckgo search request failed for query 'daraz competitors': HTTPSConnectionPool(host='duckduckgo.com', port=443): Max retries exceeded with url: /html/?q=daraz+competitors (Caused by ConnectTimeoutError(<HTTPSConnection(host='duckduckgo.com', port=443) at 0x171b2100190>, 'Connection to duckduckgo.com timed out. (connect timeout=30)'))
+2026-05-12 03:59:58,972 - discover_competitor_runtime - WARNING - duckduckgo search request failed for query 'Online Shopping Pakistan Fashion Electronics competitors': HTTPSConnectionPool(host='duckduckgo.com', port=443): Max retries exceeded with url: /html/?q=Online+Shopping+Pakistan+Fashion+Electronics+competitors (Caused by ConnectTimeoutError(<HTTPSConnection(host='duckduckgo.com', port=443) at 0x171b18282d0>, 'Connection to duckduckgo.com timed out. (connect timeout=30)'))
+2026-05-12 04:00:16,930 - discover_competitor_runtime - WARNING - duckduckgo search request failed for query 'daraz alternatives': HTTPSConnectionPool(host='duckduckgo.com', port=443): Max retries exceeded with url: /html/?q=daraz+alternatives (Caused by ConnectTimeoutError(<HTTPSConnection(host='duckduckgo.com', port=443) at 0x171b2100050>, 'Connection to duckduckgo.com timed out. (connect timeout=30)'))
+2026-05-12 04:00:25,037 - discover_competitor_runtime - WARNING - duckduckgo search request failed for query 'Online Shopping Pakistan Fashion Electronics alternatives': HTTPSConnectionPool(host='duckduckgo.com', port=443): Max retries exceeded with url: /html/?q=Online+Shopping+Pakistan+Fashion+Electronics+alternatives (Caused by ConnectTimeoutError(<HTTPSConnection(host='duckduckgo.com', port=443) at 0x171b2101950>, 'Connection to duckduckgo.com timed out. (connect timeout=30)'))
+2026-05-12 04:00:42,545 - discover_competitor_runtime - WARNING - duckduckgo search request failed for query 'Online Shopping Pakistan Fashion Electronics competitors': HTTPSConnectionPool(host='duckduckgo.com', port=443): Max retries exceeded with url: /html/?q=Online+Shopping+Pakistan+Fashion+Electronics+competitors (Caused by ConnectTimeoutError(<HTTPSConnection(host='duckduckgo.com', port=443) at 0x171b182bd90>, 'Connection to duckduckgo.com timed out. (connect timeout=30)'))
+2026-05-12 04:00:49,311 - discover_competitor_runtime - WARNING - duckduckgo search request failed for query 'daraz pakistan app camera competitors': HTTPSConnectionPool(host='duckduckgo.com', port=443): Max retries exceeded with url: /html/?q=daraz+pakistan+app+camera+competitors (Caused by ConnectTimeoutError(<HTTPSConnection(host='duckduckgo.com', port=443) at 0x171b2101810>, 'Connection to duckduckgo.com timed out. (connect timeout=30)'))
+2026-05-12 04:01:08,636 - discover_competitor_runtime - WARNING - duckduckgo search request failed for query 'Online Shopping Pakistan Fashion Electronics alternatives': HTTPSConnectionPool(host='duckduckgo.com', port=443): Max retries exceeded with url: /html/?q=Online+Shopping+Pakistan+Fashion+Electronics+alternatives (Caused by ConnectTimeoutError(<HTTPSConnection(host='duckduckgo.com', port=443) at 0x171b2103750>, 'Connection to duckduckgo.com timed out. (connect timeout=30)'))
+2026-05-12 04:01:19,702 - discover_competitor_runtime - WARNING - duckduckgo search request failed for query 'daraz pakistan app camera alternatives': HTTPSConnectionPool(host='duckduckgo.com', port=443): Max retries exceeded with url: /html/?q=daraz+pakistan+app+camera+alternatives (Caused by ConnectTimeoutError(<HTTPSConnection(host='duckduckgo.com', port=443) at 0x171b2102ad0>, 'Connection to duckduckgo.com timed out. (connect timeout=30)'))
+2026-05-12 04:01:31,428 - discover_competitor_runtime - INFO - \U0001f3af Found 21 candidate URLs
+2026-05-12 04:01:31,491 - discover_competitor_runtime - INFO - \u2705 Verifying candidate relevance...
+2026-05-12 04:01:31,492 - discover_competitor_runtime - INFO - \U0001f50d [2/21] Checking: daraz.com
+2026-05-12 04:01:31,492 - discover_competitor_runtime - INFO - Scraping URL: https://daraz.com/
+2026-05-12 04:01:32,978 - discover_competitor_runtime - INFO - Successfully scraped 12 characters from https://daraz.com/
+2026-05-12 04:01:33,024 - discover_competitor_runtime - WARNING - duckduckgo search request failed for query 'daraz pakistan app camera competitors': HTTPSConnectionPool(host='duckduckgo.com', port=443): Max retries exceeded with url: /html/?q=daraz+pakistan+app+camera+competitors (Caused by ConnectTimeoutError(<HTTPSConnection(host='duckduckgo.com', port=443) at 0x171b2103610>, 'Connection to duckduckgo.com timed out. (connect timeout=30)'))
+2026-05-12 04:01:33,044 - ollama_chat_model_runtime - INFO - Starting Ollama operation: competitor_candidate_validation
+2026-05-12 04:01:41,095 - httpx - INFO - HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2026-05-12 04:01:41,096 - ollama_chat_model_runtime - INFO - Completed competitor_candidate_validation successfully
+2026-05-12 04:01:41,098 - discover_competitor_runtime - INFO - \u26a0\ufe0f  Skipped (not relevant): daraz.com
+2026-05-12 04:01:41,099 - discover_competitor_runtime - INFO - \U0001f50d [11/21] Checking: poki.com
+2026-05-12 04:01:41,100 - discover_competitor_runtime - INFO - Scraping URL: https://poki.com/
+2026-05-12 04:01:42,406 - discover_competitor_runtime - INFO - Successfully scraped 6014 characters from https://poki.com/
+2026-05-12 04:01:42,411 - ollama_chat_model_runtime - INFO - Starting Ollama operation: competitor_candidate_validation
+2026-05-12 04:01:57,403 - discover_competitor_runtime - WARNING - duckduckgo search request failed for query 'daraz pakistan app camera alternatives': HTTPSConnectionPool(host='duckduckgo.com', port=443): Max retries exceeded with url: /html/?q=daraz+pakistan+app+camera+alternatives (Caused by ConnectTimeoutError(<HTTPSConnection(host='duckduckgo.com', port=443) at 0x171b34ecb90>, 'Connection to duckduckgo.com timed out. (connect timeout=30)'))
+2026-05-12 04:02:00,724 - discover_competitor_runtime - INFO - \U0001f3af Found 21 candidate URLs
+2026-05-12 04:02:00,786 - discover_competitor_runtime - INFO - \u2705 Verifying candidate relevance...
+2026-05-12 04:02:00,787 - discover_competitor_runtime - INFO - \U0001f50d [2/21] Checking: daraz.com
+2026-05-12 04:02:00,788 - discover_competitor_runtime - INFO - Scraping URL: https://daraz.com/
+2026-05-12 04:02:02,045 - discover_competitor_runtime - INFO - Successfully scraped 12 characters from https://daraz.com/
+2026-05-12 04:02:02,108 - ollama_chat_model_runtime - INFO - Starting Ollama operation: competitor_candidate_validation
+2026-05-12 04:02:10,303 - httpx - INFO - HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2026-05-12 04:02:10,368 - ollama_chat_model_runtime - INFO - Completed competitor_candidate_validation successfully
+2026-05-12 04:02:10,368 - discover_competitor_runtime - INFO - \u26a0\ufe0f  Skipped (not relevant): poki.com
+2026-05-12 04:02:10,368 - discover_competitor_runtime - INFO - \U0001f50d [12/21] Checking: crazygames.com
+2026-05-12 04:02:10,369 - discover_competitor_runtime - INFO - Scraping URL: https://www.crazygames.com/
+2026-05-12 04:02:11,667 - discover_competitor_runtime - INFO - Successfully scraped 3696 characters from https://www.crazygames.com/
+2026-05-12 04:02:11,732 - ollama_chat_model_runtime - INFO - Starting Ollama operation: competitor_candidate_validation
+2026-05-12 04:02:16,673 - httpx - INFO - HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2026-05-12 04:02:16,725 - ollama_chat_model_runtime - INFO - Completed competitor_candidate_validation successfully
+2026-05-12 04:02:16,725 - discover_competitor_runtime - INFO - \u2705 Verified: daraz.com (score: 100)
+2026-05-12 04:02:16,726 - discover_competitor_runtime - INFO - \U0001f50d [11/21] Checking: poki.com
+2026-05-12 04:02:16,727 - discover_competitor_runtime - INFO - Scraping URL: https://poki.com/
+2026-05-12 04:02:18,030 - discover_competitor_runtime - INFO - Successfully scraped 6025 characters from https://poki.com/
+2026-05-12 04:02:18,056 - ollama_chat_model_runtime - INFO - Starting Ollama operation: competitor_candidate_validation
+2026-05-12 04:02:45,476 - httpx - INFO - HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2026-05-12 04:02:45,478 - ollama_chat_model_runtime - INFO - Completed competitor_candidate_validation successfully
+2026-05-12 04:02:45,479 - discover_competitor_runtime - INFO - \u26a0\ufe0f  Skipped (not relevant): crazygames.com
+2026-05-12 04:02:45,480 - discover_competitor_runtime - INFO - \U0001f50d [13/21] Checking: igrice123.rs
+2026-05-12 04:02:45,480 - discover_competitor_runtime - INFO - Scraping URL: https://www.igrice123.rs/
+2026-05-12 04:02:47,163 - discover_competitor_runtime - INFO - Successfully scraped 4492 characters from https://www.igrice123.rs/
+2026-05-12 04:02:47,166 - ollama_chat_model_runtime - INFO - Starting Ollama operation: competitor_candidate_validation
+2026-05-12 04:03:10,625 - httpx - INFO - HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2026-05-12 04:03:10,653 - ollama_chat_model_runtime - INFO - Completed competitor_candidate_validation successfully
+2026-05-12 04:03:10,653 - discover_competitor_runtime - INFO - \u26a0\ufe0f  Skipped (not relevant): poki.com
+2026-05-12 04:03:10,654 - discover_competitor_runtime - INFO - \U0001f50d [12/21] Checking: crazygames.com
+2026-05-12 04:03:10,655 - discover_competitor_runtime - INFO - Scraping URL: https://www.crazygames.com/
+2026-05-12 04:03:12,014 - discover_competitor_runtime - INFO - Successfully scraped 3696 characters from https://www.crazygames.com/
+2026-05-12 04:03:12,018 - ollama_chat_model_runtime - INFO - Starting Ollama operation: competitor_candidate_validation
+2026-05-12 04:03:46,572 - httpx - INFO - HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2026-05-12 04:03:46,635 - ollama_chat_model_runtime - INFO - Completed competitor_candidate_validation successfully
+2026-05-12 04:03:46,638 - discover_competitor_runtime - INFO - \u26a0\ufe0f  Skipped (not relevant): igrice123.rs
+2026-05-12 04:03:46,639 - discover_competitor_runtime - INFO - \U0001f50d [14/21] Checking: kizi.com
+2026-05-12 04:03:46,641 - discover_competitor_runtime - INFO - Scraping URL: https://kizi.com/
+2026-05-12 04:03:49,459 - discover_competitor_runtime - INFO - Successfully scraped 5911 characters from https://kizi.com/
+2026-05-12 04:03:49,462 - ollama_chat_model_runtime - INFO - Starting Ollama operation: competitor_candidate_validation
+2026-05-12 04:04:12,549 - httpx - INFO - HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2026-05-12 04:04:12,601 - ollama_chat_model_runtime - INFO - Completed competitor_candidate_validation successfully
+2026-05-12 04:04:12,603 - discover_competitor_runtime - INFO - \u26a0\ufe0f  Skipped (not relevant): crazygames.com
+2026-05-12 04:04:12,603 - discover_competitor_runtime - INFO - \U0001f50d [13/21] Checking: igrice123.rs
+2026-05-12 04:04:12,604 - discover_competitor_runtime - INFO - Scraping URL: https://www.igrice123.rs/
+2026-05-12 04:04:14,375 - discover_competitor_runtime - INFO - Successfully scraped 4492 characters from https://www.igrice123.rs/
+2026-05-12 04:04:14,380 - ollama_chat_model_runtime - INFO - Starting Ollama operation: competitor_candidate_validation
+2026-05-12 04:04:41,440 - httpx - INFO - HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2026-05-12 04:04:41,492 - ollama_chat_model_runtime - INFO - Completed competitor_candidate_validation successfully
+2026-05-12 04:04:41,493 - discover_competitor_runtime - INFO - \u26a0\ufe0f  Skipped (not relevant): kizi.com
+2026-05-12 04:04:41,494 - discover_competitor_runtime - INFO - \U0001f50d [15/21] Checking: gamesgames.com
+2026-05-12 04:04:41,495 - discover_competitor_runtime - INFO - Scraping URL: https://www.gamesgames.com/
+2026-05-12 04:04:44,806 - discover_competitor_runtime - INFO - Successfully scraped 8997 characters from https://www.gamesgames.com/
+2026-05-12 04:04:44,809 - ollama_chat_model_runtime - INFO - Starting Ollama operation: competitor_candidate_validation
+2026-05-12 04:05:15,003 - httpx - INFO - HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2026-05-12 04:05:15,054 - ollama_chat_model_runtime - INFO - Completed competitor_candidate_validation successfully
+2026-05-12 04:05:15,055 - discover_competitor_runtime - WARNING - Ollama relevance validation failed for https://www.igrice123.rs/: Could not parse valid JSON from Ollama content: line 1 column 1 (char 0)
+2026-05-12 04:05:15,056 - discover_competitor_runtime - INFO - \u26a0\ufe0f  Skipped (not relevant): igrice123.rs
+2026-05-12 04:05:15,056 - discover_competitor_runtime - INFO - \U0001f50d [14/21] Checking: kizi.com
+2026-05-12 04:05:15,056 - discover_competitor_runtime - INFO - Scraping URL: https://kizi.com/
+2026-05-12 04:05:17,422 - discover_competitor_runtime - INFO - Successfully scraped 5911 characters from https://kizi.com/
+2026-05-12 04:05:17,475 - ollama_chat_model_runtime - INFO - Starting Ollama operation: competitor_candidate_validation
+2026-05-12 04:05:41,481 - httpx - INFO - HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2026-05-12 04:05:41,532 - ollama_chat_model_runtime - INFO - Completed competitor_candidate_validation successfully
+2026-05-12 04:05:41,533 - discover_competitor_runtime - INFO - \u26a0\ufe0f  Skipped (not relevant): gamesgames.com
+2026-05-12 04:05:41,533 - discover_competitor_runtime - INFO - \U0001f50d [16/21] Checking: addictinggames.com
+2026-05-12 04:05:41,534 - discover_competitor_runtime - INFO - Scraping URL: https://www.addictinggames.com/
+2026-05-12 04:05:44,521 - discover_competitor_runtime - INFO - Successfully scraped 5118 characters from https://www.addictinggames.com/
+2026-05-12 04:05:44,525 - ollama_chat_model_runtime - INFO - Starting Ollama operation: competitor_candidate_validation
+2026-05-12 04:06:11,059 - httpx - INFO - HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2026-05-12 04:06:11,120 - ollama_chat_model_runtime - INFO - Completed competitor_candidate_validation successfully
+2026-05-12 04:06:11,121 - discover_competitor_runtime - INFO - \u26a0\ufe0f  Skipped (not relevant): kizi.com
+2026-05-12 04:06:11,121 - discover_competitor_runtime - INFO - \U0001f50d [15/21] Checking: gamesgames.com
+2026-05-12 04:06:11,121 - discover_competitor_runtime - INFO - Scraping URL: https://www.gamesgames.com/
+2026-05-12 04:06:13,689 - discover_competitor_runtime - INFO - Successfully scraped 8997 characters from https://www.gamesgames.com/
+2026-05-12 04:06:13,741 - ollama_chat_model_runtime - INFO - Starting Ollama operation: competitor_candidate_validation
+2026-05-12 04:06:38,741 - httpx - INFO - HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2026-05-12 04:06:38,742 - ollama_chat_model_runtime - INFO - Completed competitor_candidate_validation successfully
+2026-05-12 04:06:38,742 - discover_competitor_runtime - INFO - \u26a0\ufe0f  Skipped (not relevant): addictinggames.com
+2026-05-12 04:06:38,743 - discover_competitor_runtime - INFO - \U0001f50d [17/21] Checking: poki.com
+2026-05-12 04:06:38,744 - discover_competitor_runtime - INFO - Scraping URL: https://poki.com/en/popular
+2026-05-12 04:06:40,257 - discover_competitor_runtime - INFO - Successfully scraped 2808 characters from https://poki.com/en/popular
+2026-05-12 04:06:40,260 - ollama_chat_model_runtime - INFO - Starting Ollama operation: competitor_candidate_validation
+2026-05-12 04:07:11,556 - httpx - INFO - HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2026-05-12 04:07:11,558 - ollama_chat_model_runtime - INFO - Completed competitor_candidate_validation successfully
+2026-05-12 04:07:11,560 - discover_competitor_runtime - INFO - \u26a0\ufe0f  Skipped (not relevant): gamesgames.com
+2026-05-12 04:07:11,561 - discover_competitor_runtime - INFO - \U0001f50d [16/21] Checking: addictinggames.com
+2026-05-12 04:07:11,561 - discover_competitor_runtime - INFO - Scraping URL: https://www.addictinggames.com/
+2026-05-12 04:07:13,058 - discover_competitor_runtime - INFO - Successfully scraped 5118 characters from https://www.addictinggames.com/
+2026-05-12 04:07:13,110 - ollama_chat_model_runtime - INFO - Starting Ollama operation: competitor_candidate_validation
+2026-05-12 04:07:38,263 - httpx - INFO - HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2026-05-12 04:07:38,326 - ollama_chat_model_runtime - INFO - Completed competitor_candidate_validation successfully
+2026-05-12 04:07:38,326 - discover_competitor_runtime - INFO - \u26a0\ufe0f  Skipped (not relevant): poki.com
+2026-05-12 04:07:38,327 - discover_competitor_runtime - INFO - \U0001f50d [18/21] Checking: crazygames.com
+2026-05-12 04:07:38,327 - discover_competitor_runtime - INFO - Scraping URL: https://www.crazygames.com/new
+2026-05-12 04:07:39,785 - discover_competitor_runtime - INFO - Successfully scraped 1989 characters from https://www.crazygames.com/new
+2026-05-12 04:07:39,849 - ollama_chat_model_runtime - INFO - Starting Ollama operation: competitor_candidate_validation
+2026-05-12 04:08:07,359 - httpx - INFO - HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2026-05-12 04:08:07,360 - ollama_chat_model_runtime - INFO - Completed competitor_candidate_validation successfully
+2026-05-12 04:08:07,361 - discover_competitor_runtime - INFO - \u26a0\ufe0f  Skipped (not relevant): addictinggames.com
+2026-05-12 04:08:07,361 - discover_competitor_runtime - INFO - \U0001f50d [17/21] Checking: poki.com
+2026-05-12 04:08:07,361 - discover_competitor_runtime - INFO - Scraping URL: https://poki.com/en/popular
+2026-05-12 04:08:08,463 - discover_competitor_runtime - INFO - Successfully scraped 2808 characters from https://poki.com/en/popular
+2026-05-12 04:08:08,515 - ollama_chat_model_runtime - INFO - Starting Ollama operation: competitor_candidate_validation
+2026-05-12 04:08:38,622 - httpx - INFO - HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2026-05-12 04:08:38,673 - ollama_chat_model_runtime - INFO - Completed competitor_candidate_validation successfully
+2026-05-12 04:08:38,673 - discover_competitor_runtime - INFO - \u26a0\ufe0f  Skipped (not relevant): crazygames.com
+2026-05-12 04:08:38,674 - discover_competitor_runtime - INFO - \U0001f50d [19/21] Checking: shoponlina.com
+2026-05-12 04:08:38,674 - discover_competitor_runtime - INFO - Scraping URL: https://shoponlina.com/en/best-online-shopping-website-in-pakistan/
+2026-05-12 04:08:39,848 - discover_competitor_runtime - INFO - Successfully scraped 10000 characters from https://shoponlina.com/en/best-online-shopping-website-in-pakistan/
+2026-05-12 04:08:39,851 - ollama_chat_model_runtime - INFO - Starting Ollama operation: competitor_candidate_validation
+2026-05-12 04:09:09,171 - httpx - INFO - HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2026-05-12 04:09:09,222 - ollama_chat_model_runtime - INFO - Completed competitor_candidate_validation successfully
+2026-05-12 04:09:09,222 - discover_competitor_runtime - INFO - \u26a0\ufe0f  Skipped (not relevant): poki.com
+2026-05-12 04:09:09,223 - discover_competitor_runtime - INFO - \U0001f50d [18/21] Checking: crazygames.com
+2026-05-12 04:09:09,223 - discover_competitor_runtime - INFO - Scraping URL: https://www.crazygames.com/new
+2026-05-12 04:09:10,302 - discover_competitor_runtime - INFO - Successfully scraped 1989 characters from https://www.crazygames.com/new
+2026-05-12 04:09:10,329 - ollama_chat_model_runtime - INFO - Starting Ollama operation: competitor_candidate_validation
+2026-05-12 04:09:44,683 - httpx - INFO - HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2026-05-12 04:09:44,745 - ollama_chat_model_runtime - INFO - Completed competitor_candidate_validation successfully
+2026-05-12 04:09:44,746 - discover_competitor_runtime - INFO - \u2705 Verified: shoponlina.com (score: 75)
+2026-05-12 04:09:44,746 - discover_competitor_runtime - INFO - \U0001f50d [20/21] Checking: markaz.app
+2026-05-12 04:09:44,746 - discover_competitor_runtime - INFO - Scraping URL: https://markaz.app
+2026-05-12 04:09:46,969 - discover_competitor_runtime - INFO - Successfully scraped 4277 characters from https://markaz.app
+2026-05-12 04:09:47,035 - ollama_chat_model_runtime - INFO - Starting Ollama operation: competitor_candidate_validation
+2026-05-12 04:10:14,673 - httpx - INFO - HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2026-05-12 04:10:14,674 - ollama_chat_model_runtime - INFO - Completed competitor_candidate_validation successfully
+2026-05-12 04:10:14,674 - discover_competitor_runtime - INFO - \u26a0\ufe0f  Skipped (not relevant): crazygames.com
+2026-05-12 04:10:14,675 - discover_competitor_runtime - INFO - \U0001f50d [19/21] Checking: shoponlina.com
+2026-05-12 04:10:14,675 - discover_competitor_runtime - INFO - Scraping URL: https://shoponlina.com/en/best-online-shopping-website-in-pakistan/
+2026-05-12 04:10:15,746 - discover_competitor_runtime - INFO - Successfully scraped 10000 characters from https://shoponlina.com/en/best-online-shopping-website-in-pakistan/
+2026-05-12 04:10:15,810 - ollama_chat_model_runtime - INFO - Starting Ollama operation: competitor_candidate_validation
+2026-05-12 04:10:37,391 - httpx - INFO - HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2026-05-12 04:10:37,443 - ollama_chat_model_runtime - INFO - Completed competitor_candidate_validation successfully
+2026-05-12 04:10:37,444 - discover_competitor_runtime - INFO - \u2705 Verified: markaz.app (score: 85)
+2026-05-12 04:10:37,445 - discover_competitor_runtime - INFO - \u2705 Discovery completed: 2 competitors found
+2026-05-12 04:11:04,396 - httpx - INFO - HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2026-05-12 04:11:04,439 - ollama_chat_model_runtime - INFO - Completed competitor_candidate_validation successfully
+2026-05-12 04:11:04,440 - discover_competitor_runtime - INFO - \u2705 Verified: shoponlina.com (score: 85)
+2026-05-12 04:11:04,441 - discover_competitor_runtime - INFO - \U0001f50d [20/21] Checking: markaz.app
+2026-05-12 04:11:04,441 - discover_competitor_runtime - INFO - Scraping URL: https://markaz.app
+2026-05-12 04:11:06,383 - discover_competitor_runtime - INFO - Successfully scraped 4277 characters from https://markaz.app
+2026-05-12 04:11:06,450 - ollama_chat_model_runtime - INFO - Starting Ollama operation: competitor_candidate_validation
+2026-05-12 04:11:25,534 - httpx - INFO - HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2026-05-12 04:11:25,584 - ollama_chat_model_runtime - INFO - Completed competitor_candidate_validation successfully
+2026-05-12 04:11:25,585 - discover_competitor_runtime - INFO - \u2705 Verified: markaz.app (score: 80)
+2026-05-12 04:11:25,586 - discover_competitor_runtime - INFO - \u2705 Discovery completed: 3 competitors found
+INFO:     Waiting for application shutdown.
+INFO:     Application shutdown complete.
+INFO:     Finished server process [1960]
+WARNING:  WatchFiles detected changes in 'api_server.py'. Reloading...
+C:\Users\Malik\AppData\Roaming\Python\Python314\site-packages\uvicorn\server.py:75: RuntimeWarning: coroutine 'Server.serve' was never awaited
+  return asyncio_run(self.serve(sockets=sockets), loop_factory=self.config.get_loop_factory())
+RuntimeWarning: Enable tracemalloc to get the object allocation traceback
+2026-05-12 04:11:27,908 - Chat_and_Decision - INFO - Ollama executor loaded successfully
+2026-05-12 04:11:27,975 - Onboarding - INFO - Ollama executor loaded successfully
+2026-05-12 04:11:27,992 - ProjectManager - INFO - Project database initialized: projects.db
+2026-05-12 04:11:27,994 - AnalysisManager - INFO - Analysis database initialized: analysis_history.db
+2026-05-12 04:11:27,995 - Chat_and_Decision - INFO - Database initialized: strategy_history.db
+INFO:     Started server process [15656]
+INFO:     Waiting for application startup.
+INFO:     Application startup complete.
+WARNING:  WatchFiles detected changes in 'ollama chat model.py'. Reloading...
+INFO:     Shutting down
+INFO:     Waiting for application shutdown.
+INFO:     Application shutdown complete.
+INFO:     Finished server process [15656]
+WARNING:  WatchFiles detected changes in 'utils\ollama_json_parser.py'. Reloading...
+Process SpawnProcess-6:
+Traceback (most recent call last):
+  File "C:\Python314\Lib\multiprocessing\process.py", line 320, in _bootstrap
+    self.run()
+    ~~~~~~~~^^
+  File "C:\Python314\Lib\multiprocessing\process.py", line 108, in run
+    self._target(*self._args, **self._kwargs)
+    ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Malik\AppData\Roaming\Python\Python314\site-packages\uvicorn\_subprocess.py", line 76, in subprocess_started
+    config.configure_logging()
+    ~~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "C:\Users\Malik\AppData\Roaming\Python\Python314\site-packages\uvicorn\config.py", line 377, in configure_logging
+    logging.config.dictConfig(self.log_config)
+    ~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^
+  File "C:\Python314\Lib\logging\config.py", line 946, in dictConfig
+    dictConfigClass(config).configure()
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "C:\Python314\Lib\logging\config.py", line 658, in configure
+    self.configure_logger(name, loggers[name])
+    ~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Python314\Lib\logging\config.py", line 930, in configure_logger
+    logger = logging.getLogger(name)
+  File "C:\Python314\Lib\logging\__init__.py", line 2138, in getLogger
+    return Logger.manager.getLogger(name)
+           ~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^
+  File "C:\Python314\Lib\logging\__init__.py", line 1384, in getLogger
+    self._fixupChildren(ph, rv)
+    ~~~~~~~~~~~~~~~~~~~^^^^^^^^
+  File "C:\Python314\Lib\logging\__init__.py", line 1441, in _fixupChildren
+    for c in ph.loggerMap.keys():
+             ~~~~~~~~~~~~~~~~~^^
+KeyboardInterrupt
+2026-05-12 04:16:29,182 - Chat_and_Decision - INFO - Ollama executor loaded successfully
+2026-05-12 04:16:29,185 - Onboarding - INFO - Ollama executor loaded successfully
+2026-05-12 04:16:29,198 - ProjectManager - INFO - Project database initialized: projects.db
+2026-05-12 04:16:29,199 - AnalysisManager - INFO - Analysis database initialized: analysis_history.db
+2026-05-12 04:16:29,201 - Chat_and_Decision - INFO - Database initialized: strategy_history.db
+INFO:     Started server process [2164]
+INFO:     Waiting for application startup.
+INFO:     Application startup complete.

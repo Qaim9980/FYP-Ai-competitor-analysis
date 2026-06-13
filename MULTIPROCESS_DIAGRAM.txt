@@ -1,0 +1,271 @@
+MULTIPROCESS ANALYSIS - VISUAL FLOW DIAGRAM
+===========================================
+
+┌─────────────────────────────────────────────────────────────────────┐
+│                         USER INTERFACE                              │
+│  ┌──────────────────────────────────────────────────────────────┐  │
+│  │  [Start Analysis Button]                                      │  │
+│  │                                                               │  │
+│  │  ┌────────────────────────────────────────────────────────┐  │  │
+│  │  │  Analysis Progress                                      │  │  │
+│  │  │  ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━  │  │  │
+│  │  │  Progress: 45%                    Status: Running       │  │  │
+│  │  │                                                         │  │  │
+│  │  │  ┌─────────────────────────────────────────────────┐   │  │  │
+│  │  │  │ [21:45:00] Starting analysis...                 │   │  │  │
+│  │  │  │ [21:45:05] Scraping example.com                 │   │  │  │
+│  │  │  │ [21:45:10] Analyzing competitors                │   │  │  │
+│  │  │  │ [21:45:15] Processing results...                │   │  │  │
+│  │  │  └─────────────────────────────────────────────────┘   │  │  │
+│  │  └────────────────────────────────────────────────────────┘  │  │
+│  └──────────────────────────────────────────────────────────────┘  │
+└─────────────────────────────────────────────────────────────────────┘
+                              │
+                              │ HTTP POST /api/analysis/run
+                              ▼
+┌─────────────────────────────────────────────────────────────────────┐
+│                      API SERVER (Port 8000)                         │
+│  ┌──────────────────────────────────────────────────────────────┐  │
+│  │  1. Receive analysis request                                 │  │
+│  │  2. Create DB record (status: running, progress: 0)          │  │
+│  │  3. Clear analysis.log                                       │  │
+│  │  4. Spawn worker process ──────────────────────┐             │  │
+│  │  5. Return immediately (<1s) ✅                │             │  │
+│  └──────────────────────────────────────────────────────────────┘  │
+│                                                    │                │
+│  ┌──────────────────────────────────────────────────────────────┐  │
+│  │  GET /api/analysis/{id}/log                                  │  │
+│  │  - Read analysis.log                                         │  │
+│  │  - Return logs + status + progress                           │  │
+│  │  - Polled every 2 seconds by frontend                        │  │
+│  └──────────────────────────────────────────────────────────────┘  │
+└─────────────────────────────────────────────────────────────────────┘
+                                                     │
+                                                     │ subprocess.Popen()
+                                                     ▼
+┌─────────────────────────────────────────────────────────────────────┐
+│                    WORKER PROCESS (Separate)                        │
+│  ┌──────────────────────────────────────────────────────────────┐  │
+│  │  python analysis_worker.py 123 user_id example.com [...]     │  │
+│  └──────────────────────────────────────────────────────────────┘  │
+│                                                                     │
+│  ┌──────────────────────────────────────────────────────────────┐  │
+│  │  Step 1: Initialize (0%)                                     │  │
+│  │    ├─ Write to analysis.log                                  │  │
+│  │    └─ Update DB: progress=0, status=running                  │  │
+│  │                                                               │  │
+│  │  Step 2: Scrape websites (10-25%)                            │  │
+│  │    ├─ Scrape your website                                    │  │
+│  │    ├─ Scrape competitor websites                             │  │
+│  │    ├─ Write progress to log                                  │  │
+│  │    └─ Update DB: progress=25                                 │  │
+│  │                                                               │  │
+│  │  Step 3: AI Analysis (25-70%)                                │  │
+│  │    ├─ Analyze 8 dimensions per site                          │  │
+│  │    ├─ Generate strategic recommendations                     │  │
+│  │    ├─ Write progress to log                                  │  │
+│  │    └─ Update DB: progress=70                                 │  │
+│  │                                                               │  │
+│  │  Step 4: Save Results (70-100%)                              │  │
+│  │    ├─ Save insights to DB                                    │  │
+│  │    ├─ Save full report                                       │  │
+│  │    ├─ Write completion to log                                │  │
+│  │    └─ Update DB: progress=100, status=completed              │  │
+│  │                                                               │  │
+│  │  Step 5: Exit cleanly ✅                                     │  │
+│  └──────────────────────────────────────────────────────────────┘  │
+│                              │                                      │
+│                              │ Writes to                            │
+│                              ▼                                      │
+│  ┌──────────────────────────────────────────────────────────────┐  │
+│  │  analysis.log                                                │  │
+│  │  ────────────────────────────────────────────────────────    │  │
+│  │  [2026-05-29 21:45:00] Analysis 123: 0% - Starting          │  │
+│  │  [2026-05-29 21:45:05] Analysis 123: 10% - Initializing     │  │
+│  │  [2026-05-29 21:45:10] Analysis 123: 25% - Scraping         │  │
+│  │  [2026-05-29 21:45:20] Analysis 123: 70% - Processing       │  │
+│  │  [2026-05-29 21:45:30] Analysis 123: 100% - Complete ✅     │  │
+│  └──────────────────────────────────────────────────────────────┘  │
+└─────────────────────────────────────────────────────────────────────┘
+                              │
+                              │ Read by API
+                              ▼
+┌─────────────────────────────────────────────────────────────────────┐
+│                         DATABASE (SQLite)                           │
+│  ┌──────────────────────────────────────────────────────────────┐  │
+│  │  analysis_runs table:                                        │  │
+│  │  ┌────┬────────┬──────────┬──────────────────────────────┐  │  │
+│  │  │ id │ status │ progress │ full_report                   │  │  │
+│  │  ├────┼────────┼──────────┼──────────────────────────────┤  │  │
+│  │  │123 │running │    45    │ {...}                         │  │  │
+│  │  └────┴────────┴──────────┴──────────────────────────────┘  │  │
+│  │                                                               │  │
+│  │  analysis_insights table:                                    │  │
+│  │  ┌────┬────────────┬──────────────────────────────────────┐  │  │
+│  │  │ id │analysis_id │ title                                │  │  │
+│  │  ├────┼────────────┼──────────────────────────────────────┤  │  │
+│  │  │ 1  │    123     │ Improve mobile UX                    │  │  │
+│  │  │ 2  │    123     │ Enhance SEO strategy                 │  │  │
+│  │  └────┴────────────┴──────────────────────────────────────┘  │  │
+│  └──────────────────────────────────────────────────────────────┘  │
+└─────────────────────────────────────────────────────────────────────┘
+
+
+TIMELINE COMPARISON
+===================
+
+BEFORE (Blocking):
+──────────────────
+0s    User clicks "Start Analysis"
+      ↓
+0s    API receives request
+      ↓
+0-60s [API BLOCKED - Server unresponsive] ❌
+      ↓
+60s   Analysis complete
+      ↓
+60s   API returns response
+      ↓
+60s   User sees results
+
+
+AFTER (Non-blocking):
+─────────────────────
+0s    User clicks "Start Analysis"
+      ↓
+0s    API receives request
+      ↓
+0.5s  API spawns worker & returns ✅
+      ↓
+0.5s  User sees "Analysis started" message
+      ↓
+2s    Frontend polls progress (0%)
+      ↓
+4s    Frontend polls progress (10%)
+      ↓
+6s    Frontend polls progress (25%)
+      ↓
+...   [API remains responsive] ✅
+      ↓
+30s   Frontend polls progress (70%)
+      ↓
+40s   Frontend polls progress (100%)
+      ↓
+40s   User sees "Analysis complete" ✅
+
+
+KEY BENEFITS
+============
+
+✅ API Response Time:     60s → 0.5s  (120x faster)
+✅ API Availability:      Blocked → Always responsive
+✅ User Experience:       Blind wait → Real-time progress
+✅ Error Isolation:       API crash → Worker crash only
+✅ Scalability:           1 at a time → Multiple concurrent
+✅ Monitoring:            None → Live logs
+✅ Debugging:             Hard → Easy (check analysis.log)
+
+
+PROCESS ISOLATION
+=================
+
+┌─────────────────┐     ┌─────────────────┐     ┌─────────────────┐
+│   API Process   │     │ Worker Process  │     │ Worker Process  │
+│   (Port 8000)   │     │  (Analysis 1)   │     │  (Analysis 2)   │
+│                 │     │                 │     │                 │
+│  Always running │     │  Runs & exits   │     │  Runs & exits   │
+│  Handles HTTP   │     │  Independent    │     │  Independent    │
+│  Spawns workers │     │  Isolated       │     │  Isolated       │
+└─────────────────┘     └─────────────────┘     └─────────────────┘
+        │                       │                       │
+        └───────────────────────┴───────────────────────┘
+                                │
+                        Shared: analysis.log
+                                Database
+
+
+FRONTEND POLLING LOOP
+=====================
+
+┌─────────────────────────────────────────────────────────────┐
+│  useEffect(() => {                                          │
+│    const interval = setInterval(async () => {              │
+│      const response = await fetch(                         │
+│        `/api/analysis/${id}/log?token=${token}`            │
+│      );                                                     │
+│      const data = await response.json();                   │
+│                                                             │
+│      setProgress(data.progress);                           │
+│      setLogs(data.logs);                                   │
+│                                                             │
+│      if (data.status === 'completed') {                    │
+│        clearInterval(interval);  // Stop polling           │
+│        onComplete();                                       │
+│      }                                                      │
+│    }, 2000);  // Poll every 2 seconds                      │
+│                                                             │
+│    return () => clearInterval(interval);                   │
+│  }, [id, token]);                                          │
+└─────────────────────────────────────────────────────────────┘
+
+
+ERROR HANDLING
+==============
+
+Scenario 1: Worker crashes
+───────────────────────────
+Worker Process → Crash ❌
+                   ↓
+            analysis.log shows error
+                   ↓
+            DB status = "failed"
+                   ↓
+            API still responsive ✅
+                   ↓
+            Frontend shows error message
+
+
+Scenario 2: API restarts during analysis
+─────────────────────────────────────────
+API Process → Restart
+                   ↓
+            Worker still running ✅
+                   ↓
+            analysis.log still updating
+                   ↓
+            DB still updating
+                   ↓
+            Analysis completes normally ✅
+
+
+Scenario 3: Database locked
+────────────────────────────
+Worker → Try to update DB
+              ↓
+         DB locked (timeout)
+              ↓
+         Retry with backoff
+              ↓
+         Success or log error
+              ↓
+         Continue analysis
+
+
+TESTING CHECKLIST
+=================
+
+□ Start API server
+□ Trigger analysis via API
+□ Verify API returns in <1 second
+□ Check worker process exists: ps aux | grep analysis_worker
+□ Watch analysis.log: tail -f analysis.log
+□ Poll progress endpoint: curl /api/analysis/123/log
+□ Verify progress increases: 0 → 10 → 25 → 70 → 100
+□ Verify status changes: running → completed
+□ Check worker exits after completion
+□ Verify results saved in database
+□ Test frontend component shows progress
+□ Test multiple concurrent analyses
+□ Test error handling (invalid website)
+□ Test API restart during analysis
+□ Verify log file clears on new analysis

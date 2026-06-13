@@ -1,0 +1,639 @@
+The Islamia University of Bahawalpur
+
+
+
+
+
+
+
+
+
+AI Strategic Advisor: Multi-User Competitor Intelligence Platform
+
+
+
+
+
+
+
+
+
+
+
+A project presented to
+
+Department of Artificial Intelligence, IUB Bahawalpur
+
+
+
+
+
+In partial fulfillment
+
+of the requirement for the degree of
+
+
+
+
+
+
+
+
+
+Bachelor of Science in Artificial Intelligence (20xx-20xx)
+
+
+
+By
+
+
+
+
+
+
+
+	Student Name
+
+	Roll No
+
+	Session 
+
+
+
+DECLARATION
+
+We hereby declare that this software, neither whole nor as a part has been copied out from any source. It is further declared that we have developed this software and accompanied report entirely on the basis of our personal efforts. If any part of this project is proved to be copied out from any source or found to be reproduction of some other. We will stand by the consequences. No Portion of the work presented has been submitted of any application for any other degree or qualification of this or any other university or institute of learning.
+
+
+
+
+
+
+
+
+
+	Student Name
+
+	
+
+	
+
+	
+
+	
+
+	
+
+	
+
+	
+
+	
+
+	
+
+	
+
+	
+
+	
+
+	
+
+	
+
+		
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+CERTIFICATE OF APPROVAL
+
+
+
+It is to certify that the final year project titled "AI Strategic Advisor: Multi-User Competitor Intelligence Platform" was developed as partial fulfillment for the BS (AI) degree.
+
+The project implementation, evaluation, and final report preparation were completed by the student under the supervision of the assigned faculty supervisor and are considered adequate in scope and quality for BS (AI).
+
+
+
+
+
+Supervisor  
+
+
+
+
+
+----------------------------------- 
+
+
+
+
+
+External Examiner 
+
+
+
+
+
+------------------------------------
+
+
+
+
+
+Chairman Department of Artificial Intelligence
+
+
+
+
+
+-----------------------------------
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Acknowledgement
+
+
+
+I sincerely thank my supervisor, faculty members, classmates, and family for their guidance and support throughout this final year project. Their feedback during planning, implementation, and evaluation phases helped improve both the system quality and this report.
+
+
+
+
+
+
+
+
+
+
+
+	Student Name 
+
+	
+
+	-----------------------------
+
+	
+
+	
+
+	
+
+	
+
+	
+
+	
+
+	
+
+	
+
+	
+
+	
+
+	
+
+	
+
+	
+
+	
+
+	
+
+	
+
+		
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Abbreviations
+
+
+
+The following abbreviations are used throughout this report for consistency.
+
+
+
+API
+
+Application Programming Interface
+
+LLM
+
+Large Language Model
+
+NLP
+
+Natural Language Processing
+
+KPI
+
+Key Performance Indicator
+
+SDLC
+
+Software Development Life Cycle
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Table of Contents
+
+1 Introduction	1
+
+	1.1 Brief	1
+
+	1.2 Relevance to Course Modules	1
+
+	1.3 Project Background	1
+
+	1.4 Related Material and Literature	1
+
+	1.5 Analysis from Literature Review (in the context of your project)	1
+
+	1.6 Methodology and Software Lifecycle for This Project	1
+
+	1.6.1 Rationale behind Selected Methodology	1
+
+2 Problem Definition	2
+
+	2.1 Problem Statement	2
+
+	2.2 Deliverables and Development Requirements	2
+
+	2.3 Current System	2
+
+	Figure 2.1: Sample picture	2
+
+3 Requirement Analysis	3
+
+	3.1 Use Cases Diagram	3
+
+	3.2 Functional Requirements	3
+
+	3.3 Non-Functional Requirements	3
+
+4 Design and Architecture	4
+
+	4.1 System Architecture	4
+
+	4.2 Data Representation [Diagram + Description]	4
+
+	4.3 Process Flow/Representation	4
+
+5 Implementation	5
+
+	5.1 Algorithm	5
+
+	5.2 External APIs	5
+
+	5.3 User Interface	5
+
+6 Testing and Evaluation	6
+
+	6.1 Manual Testing	6
+
+	6.1.1 System testing	6
+
+	6.1.2 Unit Testing	6
+
+	6.1.3 Functional Testing	7
+
+	6.1.4 Integration Testing	7
+
+	6.2 Automated Testing:	8
+
+7 Conclusion and Future Work	9
+
+	7.1 Conclusion	9
+
+	7.2 Future Work	9
+
+
+
+		
+
+
+
+1 Introduction
+
+This chapter introduces the AI Strategic Advisor project, its motivation, technical direction, and expected academic contribution in the context of modern competitor intelligence systems.
+
+
+
+1.1 Brief
+
+AI Strategic Advisor is a FastAPI-based web platform that collects competitor signals, scores them using deterministic rules, and presents a single high-priority recommendation for business decision-making. The system includes multi-user authentication, analysis history, context-aware chat support, and dashboard views for opportunities, risks, and action plans.
+
+
+
+1.2 Relevance to Course Modules
+
+The project applies concepts from Software Engineering (SDLC, modular design), Artificial Intelligence (signal interpretation and model-assisted summaries), Database Systems (SQLite schema design and user-scoped data handling), Web Engineering (API + frontend integration), Human Computer Interaction (dashboard usability), and Software Testing (unit, functional, integration, and regression checks).
+
+
+
+1.3 Project Background
+
+Small and medium businesses often monitor competitors manually through scattered web pages, social updates, and pricing announcements. This process is slow, inconsistent, and difficult to justify in executive meetings. The project was designed to convert noisy competitor updates into evidence-backed priorities with clear next actions.
+
+
+
+1.4 Related Material and Literature
+
+Existing market intelligence products provide rich dashboards but are often expensive or too generic for student-scale deployments. Academic and industry work emphasizes combining structured data pipelines with explainable decision logic. This project follows that direction by prioritizing deterministic scoring and controlled natural-language explanations.
+
+
+
+1.5 Analysis from Literature Review (in the context of your project)
+
+Literature and product analysis showed that black-box summaries reduce trust when recommendations are not traceable. Therefore, this project anchored each recommendation to explicit evidence text, confidence score, urgency estimate, and do-nothing risk window. This improved transparency and user confidence during evaluation.
+
+
+
+1.6 Methodology and Software Lifecycle for This Project
+
+An iterative and incremental SDLC was used. Each iteration delivered one stable capability (authentication, context onboarding, intelligence run orchestration, dashboard insight rendering, chat assistant, and reportable testing). Feedback from each cycle was used to refine reliability, UI consistency, and output coherence.
+
+
+
+1.6.1 Rationale behind Selected Methodology
+
+A fully linear model was avoided because requirements evolved during implementation (multi-user support, quality gates, adaptive recommendation timing, and model routing). Iterative delivery allowed controlled feature expansion while keeping the production app deployable after each milestone.
+
+
+
+
+
+
+
+
+
+
+
+2 Problem Definition
+
+This chapter defines the business and technical problem addressed by the project and clarifies expected outcomes, constraints, and practical deliverables.
+
+
+
+2.1 Problem Statement
+
+The key problem is to provide timely, trustworthy competitor intelligence without requiring a large analyst team. The system must ingest signals, evaluate them consistently, and convert them into concise strategic actions that are understandable by founders, managers, and non-technical stakeholders.
+
+
+
+2.2 Deliverables and Development Requirements
+
+Major deliverables include: (1) multi-user web application, (2) competitor discovery and context setup, (3) deterministic scoring engine, (4) intelligence run tracking with logs and history, (5) context-aware chat assistant, and (6) deployable production package with startup scripts and documentation.
+
+
+
+2.3 Current System 
+
+Before implementation, competitor monitoring relied on ad hoc notes, spreadsheets, and manual browsing. Evidence was fragmented and decisions were delayed. The proposed platform centralizes these tasks and provides a repeatable workflow from data intake to final recommendation.
+
+
+
+
+
+Figure 2.1 presents the application dashboard and analysis workflow view used during evaluation.
+
+
+
+Figure 2.1: Dashboard and analysis workflow snapshot
+
+
+
+Table 2.1 compares existing manual competitor tracking with the proposed system approach.
+
+Table 2.1: Existing practice vs proposed platform
+
+
+
+Existing Practice
+
+Observed Issue
+
+Operational Impact
+
+Manual competitor tracking
+
+Slow and inconsistent updates
+
+Delayed strategic response
+
+Scattered evidence in notes/chats
+
+Low traceability of decisions
+
+Reduced executive confidence
+
+
+
+
+
+Key deliverable highlights are listed below.
+
+		Unified dashboard with evidence-based strategic recommendation
+
+		Multi-user workspace with run history and context-aware chat assistant
+
+		
+
+		
+
+
+
+3 Requirement Analysis
+
+This chapter presents the software requirements for the implemented platform, including use cases, core functional requirements, and quality constraints.
+
+
+
+3.1 Use Cases Diagram
+
+Primary actors are: Business User and System Administrator. Core use cases include sign up/login, provide business context, start intelligence run, review priority insight, ask contextual chat questions, inspect raw signals, and manage profile/settings. The same flow is accessible through dashboard and analysis history side panel.
+
+3.2 Functional Requirements
+
+FR-01 User authentication and session management. FR-02 Save and update business profile. FR-03 Support manual and auto competitor onboarding. FR-04 Execute intelligence runs and show live progress. FR-05 Generate evidence-backed priority cards. FR-06 Provide chat responses using current analysis context. FR-07 Maintain run history and allow reset/delete operations.
+
+3.3 Non-Functional Requirements
+
+NFR-01 Response clarity and coherence for recommendation text. NFR-02 Data isolation per authenticated user. NFR-03 Reliable startup and local deployment on Windows. NFR-04 Consistent UI across dashboard, profile, settings, and signals pages. NFR-05 Graceful fallback when external model/runtime is unavailable.
+
+
+
+4 Design and Architecture
+
+This chapter explains the selected architecture, data representation, and process flow used to transform raw competitive signals into actionable insights.
+
+
+
+4.1 System Architecture
+
+The system follows a layered architecture: presentation layer (HTML templates + 

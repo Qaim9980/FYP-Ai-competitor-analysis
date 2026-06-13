@@ -1,0 +1,32 @@
+[2026-06-02T15:34:44.459538] Analysis worker started
+2026-06-02 15:34:44,459 - INFO - Starting analysis 17 for user Qs-GJDaIbJTB8ZHFhpmPjw
+2026-06-02 15:34:44,460 - INFO - Your site: Daraz.pk
+2026-06-02 15:34:44,460 - INFO - Competitors: ['https://www.temu.com/', 'https://shopon.pk/', 'https://www.telemart.pk', 'https://www.shophive.com', 'https://priceoye.pk', 'https://www.aliexpress.com']
+2026-06-02 15:34:44,460 - INFO - [PROGRESS] Analysis 17: 0% - running - Starting analysis
+2026-06-02 15:34:44,477 - INFO - Analysis database initialized: analysis_history.db
+2026-06-02 15:34:44,482 - INFO - Analysis updated: ID=17
+2026-06-02 15:34:45,147 - INFO - Analysis database initialized: analysis_history.db
+2026-06-02 15:34:45,148 - INFO - [PROGRESS] Analysis 17: 10% - running - Initializing analyzer
+2026-06-02 15:34:45,148 - INFO - Analysis database initialized: analysis_history.db
+2026-06-02 15:34:45,155 - INFO - Analysis updated: ID=17
+2026-06-02 15:34:45,155 - INFO - Initialized OllamaProjectExecutor with model: qwen2.5-coder:1.5b
+2026-06-02 15:34:45,155 - INFO - Initialized OllamaProjectExecutor with model: qwen2.5-coder:1.5b
+2026-06-02 15:34:45,155 - INFO - [PROGRESS] Analysis 17: 20% - running - Scraping Daraz.pk
+2026-06-02 15:34:45,158 - INFO - Analysis database initialized: analysis_history.db
+2026-06-02 15:34:45,164 - INFO - Analysis updated: ID=17
+2026-06-02 15:34:45,164 - INFO - [Qs-GJDaIbJTB8ZHFhpmPjw] Starting competitive comparison: Daraz.pk vs 5 competitors
+2026-06-02 15:34:45,165 - INFO - [Qs-GJDaIbJTB8ZHFhpmPjw] Competitors: ['https://www.temu.com/', 'https://shopon.pk/', 'https://www.telemart.pk', 'https://www.shophive.com', 'https://priceoye.pk']
+2026-06-02 15:34:45,165 - INFO - [Qs-GJDaIbJTB8ZHFhpmPjw] Phase 1/3: Analyzing your site 'Daraz.pk'
+2026-06-02 15:34:46,860 - INFO - [Qs-GJDaIbJTB8ZHFhpmPjw] Scraping website: https://Daraz.pk
+2026-06-02 15:34:52,217 - INFO - [Qs-GJDaIbJTB8ZHFhpmPjw] Successfully scraped https://Daraz.pk: 0 chars, 0 headings
+2026-06-02 15:34:52,222 - INFO - [Qs-GJDaIbJTB8ZHFhpmPjw] Starting 8-dimension analysis for https://Daraz.pk
+2026-06-02 15:34:52,222 - INFO - Starting Ollama operation: website_analysis
+2026-06-02 15:36:29,327 - INFO - HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2026-06-02 15:36:29,329 - INFO - Completed website_analysis successfully
+2026-06-02 15:36:29,330 - INFO - [Qs-GJDaIbJTB8ZHFhpmPjw] Analysis complete for https://Daraz.pk
+2026-06-02 15:36:29,330 - INFO - [Qs-GJDaIbJTB8ZHFhpmPjw] Phase 2/3: Analyzing 5 competitors
+2026-06-02 15:36:29,330 - INFO - [Qs-GJDaIbJTB8ZHFhpmPjw] Analyzing competitor 1/5: https://www.temu.com/
+2026-06-02 15:36:29,330 - INFO - [Qs-GJDaIbJTB8ZHFhpmPjw] Scraping website: https://www.temu.com/
+2026-06-02 15:36:32,370 - INFO - [Qs-GJDaIbJTB8ZHFhpmPjw] Successfully scraped https://www.temu.com/: 29520 chars, 3 headings
+2026-06-02 15:36:32,372 - INFO - [Qs-GJDaIbJTB8ZHFhpmPjw] Starting 8-dimension analysis for https://www.temu.com/
+2026-06-02 15:36:32,372 - INFO - Starting Ollama operation: website_analysis
